@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prepare a private, local preview of your project requirements.">
+  <title>Project intake | {{brand}}</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html">{{brand}}</a>
+    <nav aria-label="Primary"><a href="index.html#services">Services</a><a href="portfolio.html">Portfolio</a><a href="index.html#process">Discovery</a><a class="nav-cta" href="intake.html" aria-current="page">Project intake</a></nav>
+  </div></header>
+  <main class="shell page-head" id="main">
+    <div class="intake-layout">
+      <div>
+        <h1>Prepare a project brief</h1>
+        <p class="lede">Describe the business problem, the tools you use, and what you want to have working at the end of the project.</p>
+        <aside class="notice"><strong>Preview only</strong><p>Live inquiries are disabled. Use fictional contact information for now. The preview stays on this page until you close it or leave.</p><a href="privacy.html">Read the intake privacy notice</a></aside>
+      </div>
+      <div>
+        <noscript><p class="notice">JavaScript is required to generate a local preview.</p></noscript>
+        <form class="card fields" id="project-form" method="dialog" autocomplete="off">
+          <p>Fields are required unless marked optional.</p>
+          <div class="field-grid">
+            <label>Your name<input name="name" required maxlength="100"></label>
+            <label>Business or organization<input name="business" required maxlength="150"></label>
+            <label>Contact email<input name="email" type="email" required maxlength="254"></label>
+            <label>Phone (optional)<input name="phone" type="tel" maxlength="40"></label>
+          </div>
+          <label>Service<select name="service" required><option value="">Choose a service</option><option>Website creation and repair</option><option>AI implementation and business automation</option><option>Custom software and functional prototypes</option><option>Industrial sourcing and technical research</option><option>Help defining scope</option></select></label>
+          <label>Project requirements<textarea name="requirements" required maxlength="2000" rows="4" placeholder="Current workflow, users, constraints, and desired outcome"></textarea></label>
+          <label>Existing website or software (optional)<textarea name="existing" maxlength="500" rows="2" placeholder="Public website URL or tool name. Leave out passwords and private links."></textarea></label>
+          <div class="field-grid">
+            <label>Budget (USD)<select name="budget" required><option value="">Choose a range</option><option>Under $350</option><option>$350–$749</option><option>$750–$1,499</option><option>$1,500–$2,999</option><option>$3,000+</option><option>Need an estimate</option></select></label>
+            <label>Timeline<select name="timeline" required><option value="">Choose timing</option><option>Within 2 weeks</option><option>2–4 weeks</option><option>1–2 months</option><option>Flexible</option></select></label>
+          </div>
+          <label class="check"><input type="checkbox" name="acknowledged" required><span>I’ve read the <a href="privacy.html">intake privacy notice</a> and agree to generate a preview in this browser.</span></label>
+          <button type="submit" disabled>Generate local preview</button>
+        </form>
+        <section class="card preview" id="brief-output" aria-labelledby="brief-heading" hidden>
+          <h2 tabindex="-1" id="brief-heading">Your local project brief</h2>
+          <pre id="brief-text"></pre>
+          <div class="actions"><button type="button" id="copy-brief">Copy brief</button><button type="button" class="secondary" id="close-brief">Close preview</button></div>
+          <p id="copy-status" role="status"></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><div class="shell"><span>{{brand}}</span><a href="privacy.html">Intake privacy</a></div></footer>
+</body>
+</html>

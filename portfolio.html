@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try sample projects for an industrial supplier catalog and a human-reviewed business inquiry workflow.">
+  <title>Sample projects | {{brand}}</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html">{{brand}}</a>
+    <nav aria-label="Primary"><a href="index.html#services">Services</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="index.html#process">Discovery</a><a class="nav-cta" href="intake.html">Project intake</a></nav>
+  </div></header>
+  <main id="main">
+    <div class="shell page-head"><h1>Sample projects</h1><p class="lede">These self-directed demonstrations use fictional businesses, products, and inquiries. They don’t represent previous client work.</p></div>
+    <section class="section project" id="forgeline">
+      <div class="shell split">
+        <div><p class="eyebrow">Sample project · Industrial website</p><h2>ForgeLine</h2><p>Buyers can find components in a fictional supplier’s catalog and assemble a structured request for quotation.</p>
+          <h3>Technical capabilities</h3>
+          <ul><li>Search by part number or component name and filter by category.</li><li>Build and revise a quote request across multiple products.</li><li>Preview structured requirements and export them locally as JSON.</li></ul>
+          <a class="button" href="forgeline.html">Try ForgeLine</a>
+        </div>
+        <figure><img src="assets/forgeline.webp" width="1040" height="650" alt="ForgeLine product catalog with a search field, category filter, and selectable components"><figcaption>ForgeLine’s sample component catalog.</figcaption></figure>
+      </div>
+    </section>
+    <section class="section project tinted" id="inquiry">
+      <div class="shell split">
+        <div><p class="eyebrow">Sample project · Business automation</p><h2>AI-assisted inquiry workflow</h2><p>Explore how a team could turn an unstructured inquiry into a routing recommendation, a list of missing details, and an editable response.</p>
+          <h3>Technical capabilities</h3>
+          <ul><li>Three synthetic scenarios show routing and draft suggestions.</li><li>A reviewer can edit, request changes, or approve a response.</li><li>Changes after approval require a new review. The sample ends at a simulated outbox.</li></ul>
+          <p class="muted">The demo simulates AI suggestions with local rules and templates.</p>
+          <a class="button" href="inquiry-demo.html">Try the inquiry workflow</a>
+        </div>
+        <figure><img src="assets/inquiry.webp" width="1040" height="820" alt="Synthetic inquiry beside a routing suggestion and a response awaiting human review" loading="lazy"><figcaption>A synthetic inquiry at the review step.</figcaption></figure>
+      </div>
+    </section>
+    <section class="section" id="research">
+      <div class="shell">
+        <p class="eyebrow">Sample deliverable · Industrial research</p><h2>Precision machining shortlist</h2>
+        <p class="lede">Illustrative supplier comparison for a small batch of machined aluminum parts in the Midwest US. Supplier names and evidence are synthetic.</p>
+        <div class="table-wrap" role="region" aria-label="Supplier comparison" tabindex="0">
+          <table><caption>Sample qualification matrix</caption><thead><tr><th scope="col">Candidate</th><th scope="col">Fit</th><th scope="col">Illustrative evidence</th><th scope="col">Verify next</th></tr></thead>
+            <tbody><tr><th scope="row">Sample A</th><td>Strong</td><td>Aluminum and CNC milling listed</td><td>Confirm tolerance and batch size</td></tr><tr><th scope="row">Sample B</th><td>Possible</td><td>CNC milling listed</td><td>Confirm alloy and inspection process</td></tr><tr><th scope="row">Sample C</th><td>Unknown</td><td>Limited process detail</td><td>Request equipment and capacity list</td></tr></tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Example recommendation.</strong> Qualify Sample A first, then compare lead time and inspection capability before requesting a firm quote.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><span>{{brand}}</span><a href="privacy.html">Intake privacy</a></div></footer>
+</body>
+</html>

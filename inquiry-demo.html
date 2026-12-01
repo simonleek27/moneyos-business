@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-assisted inquiry sample | {{brand}}</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="inquiry-demo.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html">{{brand}}</a><nav aria-label="Primary"><a href="portfolio.html#inquiry">Back to portfolio</a><a class="nav-cta" href="intake.html">Project intake</a></nav>
+  </div></header>
+  <main class="shell page-head" id="main">
+    <p class="eyebrow">Sample project · Synthetic data</p>
+    <h1>AI-assisted inquiry workflow</h1>
+    <p class="lede">Choose an example and generate a simulated AI suggestion. Review the draft before moving it to the simulated outbox. The demo uses local rules and sends no messages.</p>
+    <noscript><p class="notice">JavaScript is required to run the workflow demo.</p></noscript>
+    <div class="demo-grid" id="workflow">
+      <section class="card fields" aria-labelledby="sample-heading">
+        <h2 id="sample-heading">Incoming inquiry</h2>
+        <label>Synthetic scenario<select id="scenario" disabled><option value="rfq">Industrial quote request</option><option value="repair">Website repair</option><option value="automation">Business automation</option></select></label>
+        <div class="inquiry-text"><strong id="subject"></strong><p id="message"></p></div>
+        <button type="button" id="generate" disabled>Generate suggestion</button>
+      </section>
+      <section class="card fields" aria-labelledby="review-heading">
+        <h2 id="review-heading">Human review</h2>
+        <p id="workflow-status" class="notice" role="status">Generate a suggestion to begin.</p>
+        <div id="review-tools" class="fields" hidden>
+          <dl><dt>Suggested route</dt><dd id="route"></dd><dt>Details to verify</dt><dd id="missing"></dd></dl>
+          <label>Editable response<textarea id="draft" rows="6" maxlength="1600"></textarea></label>
+          <div class="actions"><button type="button" id="approve">Approve draft</button><button type="button" id="request-changes" class="secondary">Request changes</button></div>
+        </div>
+        <button type="button" id="stage" disabled>Stage in simulated outbox</button>
+        <section id="outbox" class="notice" aria-labelledby="outbox-heading" hidden><h3 id="outbox-heading">Simulated outbox</h3><pre id="staged-message"></pre></section>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="shell"><span>{{brand}}</span><a href="portfolio.html">All sample projects</a></div></footer>
+</body>
+</html>

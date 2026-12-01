@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ForgeLine industrial catalog | Sample project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="forgeline.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="#main">ForgeLine</a><nav aria-label="Primary"><a href="#catalog">Catalog</a><a href="#quote">Quote builder</a><a href="portfolio.html#forgeline">Back to portfolio</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="catalog-hero"><div class="shell">
+      <p class="eyebrow">Sample project · Fictional industrial supplier</p>
+      <h1>Find components and build a quote request.</h1>
+      <p class="lede">Browse illustrative components for industrial equipment, then build and export a sample request. Products, part numbers, and specifications are fictional.</p>
+      <a class="button" href="#catalog">Browse catalog</a>
+    </div></section>
+    <section class="section" id="catalog"><div class="shell">
+      <h2>Component catalog</h2>
+      <noscript><p class="notice">JavaScript is required to browse and build a request.</p></noscript>
+      <div class="field-grid">
+        <label>Search products<input id="search" type="search" placeholder="Product or part number"></label>
+        <label>Category<select id="category"><option value="">All categories</option><option>Connectivity</option><option>Power</option><option>Mechanical</option></select></label>
+      </div>
+      <p class="note" id="catalog-status" role="status"></p>
+      <div class="catalog-grid" id="products"></div>
+    </div></section>
+    <section class="section tinted" id="quote"><div class="shell intake-layout">
+      <div>
+        <h2>Quote builder</h2>
+        <p>Use fictional details. You can preview and save the request locally. No quote is sent.</p>
+        <p id="selection" class="notice" role="status">No components selected.</p>
+      </div>
+      <div>
+        <form class="card fields" id="quote-form" method="dialog" autocomplete="off">
+          <div class="field-grid">
+            <label>Sample company<input name="company" required maxlength="120"></label>
+            <label>Sample email<input name="email" type="email" required maxlength="254"></label>
+            <label>Quantity per component<input name="quantity" type="number" min="1" max="1000000" required></label>
+            <label>Delivery destination<input name="delivery" required maxlength="120"></label>
+          </div>
+          <label>Requirements (optional)<textarea name="requirements" rows="3" maxlength="1000"></textarea></label>
+          <p id="quote-status" role="status"></p>
+          <button type="submit" disabled>Generate quote preview</button>
+        </form>
+        <section id="quote-preview" class="card preview" hidden>
+          <h3 id="quote-heading" tabindex="-1">Local quote preview</h3>
+          <pre id="quote-data"></pre>
+          <button type="button" id="download-quote">Download sample JSON</button>
+        </section>
+      </div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="shell"><span>ForgeLine · Fictional sample project</span><a href="portfolio.html">All sample projects</a></div></footer>
+</body>
+</html>
